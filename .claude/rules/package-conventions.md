@@ -5,7 +5,7 @@ paths:
 
 # Package conventions (all tools)
 
-Packages: `cli-kit` (`@makibm/cli-kit`, shared CLI shell, published), `gites` (two-track git workflow), `twixer` (Tailwind arbitrary-class finder), `hideai` (AI-trailer commit blocker), `layt` (image layout slicer). Each leaf tool depends on `"@makibm/cli-kit": "workspace:^"`.
+Each leaf tool depends on `"@makibm/cli-kit": "workspace:^"`.
 
 - ESM only (`"type": "module"`, NodeNext). Relative imports end in `.js` (`./y.js`); Node builtins use the `node:` prefix.
 - Everything visual comes from cli-kit: `renderLogo`, `palette`/`accent`/`dim`/`bold`, `formatHelp`, `menu`/`checkbox`/`input`/`confirm`/`search`, `Spinner`. Never re-implement banners or color escapes in a tool.

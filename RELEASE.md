@@ -56,7 +56,9 @@ pnpm changeset          # pick packages + bump type (patch/minor/major), write a
   workflow again, which then **publishes** the bumped packages to npm.
 - If no changesets exist, the publish step is a no-op.
 
-### One-time setup: the npm token
+### One-time setup: the npm token (obsolete)
+
+Obsolete since 2026-07-15 (commit df9b2b5): `release.yml` publishes through npm Trusted Publishing (OIDC) and reads no `NPM_TOKEN`. The steps below are history only.
 
 1. npmjs.com -> your avatar -> **Access Tokens** -> **Generate New Token** ->
    **Granular Access Token** (or classic **Automation** - it bypasses 2FA).

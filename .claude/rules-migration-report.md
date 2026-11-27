@@ -12,4 +12,4 @@
   - `RELEASE.md`: maintainer steps (one-time GitHub and npm setup, archive of old repos); human docs, only referenced from `releasing.md`.
   - `docs/superpowers/specs/2026-09-11-agent-workflow-design.md` and `docs/superpowers/plans/2026-09-11-agent-workflow.md`: a finished design and its implementation plan (history, most parts live outside this repo), not standing agent notes.
   - Package READMEs: product docs.
-- Open: `CLAUDE.md` still holds the same knowledge as the rules (not edited, by instruction). Trimming it to the knowledge line would remove the duplicate.
+- Done 2026-11-14 (commit 7ab2893): `CLAUDE.md` was trimmed to the package line and the knowledge line.
