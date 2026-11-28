@@ -6,10 +6,10 @@ description: Use before you commit a change in the cli-tools monorepo: install, 
 # Verify a change (repo root)
 
 1. `pnpm install` (links the workspace).
-2. `pnpm build` (tsc in all packages, cli-kit first).
+2. `pnpm build` (`pnpm -r build`, order in rule `package-conventions`).
 3. `pnpm test` (vitest run, all). Coverage: `pnpm test:coverage`.
 4. `pnpm lint` (oxlint).
-5. `pnpm format` (oxfmt --write), always before a commit; `pnpm format:check` to only check.
+5. `pnpm format` (`oxfmt .`), always before a commit; `pnpm format:check` to only check.
 6. `pnpm typecheck`.
 
 One package only: `pnpm --filter @makibm/<tool> <script>`.
