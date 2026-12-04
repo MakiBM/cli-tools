@@ -12,5 +12,5 @@ description: Use before you commit a change in the cli-tools monorepo: install, 
 5. `pnpm format` (`oxfmt .`), always before a commit; `pnpm format:check` to only check.
 6. `pnpm typecheck`.
 
-One package only: `pnpm --filter @makibm/<tool> <script>`.
+One package only: `pnpm --filter @makibm/<pkg> build|typecheck` (and `test` on leaf tools; `cli-kit` has no `test` script, so use `pnpm test packages/<pkg>` for single-package Vitest; `lint` and `format` are root-only).
 After gites test timeouts, clean stray sandboxes (rule `gites-tests`).
